@@ -1,0 +1,1 @@
+We need a pygubu wiki with structure and working examples, not a chaotic mix of info leading nowhere.
